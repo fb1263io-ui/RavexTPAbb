@@ -1,0 +1,17 @@
+name: RavexTPA
+version: 1.0.0
+main: me.ravex.ravextpa.RavexTPA
+api-version: '1.21'
+description: Text-input TPA and TPAHere dialogs for RavexSMP.
+softdepend:
+  - FoPauseMenu
+commands:
+  ravextpa:
+    description: Opens the RavexSMP TPA input dialog.
+    usage: /ravextpa <tpa|tpahere>
+    aliases: [rtpa]
+permissions:
+  ravextpa.use:
+    description: Allows players to open the TPA dialogs.
+    default: true
+    
